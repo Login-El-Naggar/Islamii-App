@@ -1,0 +1,31 @@
+class Appassets {
+  static const String introductionScreen1 = "images/intro_page1.png";
+  static const String introductionScreen2 = "images/intro_page2.png";
+  static const String introductionScreen3 = "images/intro_page3.png";
+  static const String introductionScreen4 = "images/intro_page4.png";
+  static const String introductionScreen5 = "images/into5.png";
+  static const String quranIcon = "assets/images/quran.png";
+  static const String hadethIcon = "assets/images/hadeth.png";
+  static const String sebhaIcon = "assets/images/sebhaIcon.png";
+  static const String radioIcon = "assets/images/radio.png";
+  static const String timeIcon = "assets/images/time.png";
+  static const String quranBackGround = "assets/images/quranbg.png";
+  static const String hadethBackGround = "assets/images/hadethbg.png";
+  static const String sebhaBackGround = "assets/images/sebhabg.png";
+  static const String radioBackGround = "assets/images/radiobg.png";
+  static const String timeBackGround = "assets/images/timebg.png";
+  static const String backGroundLogo = "assets/images/Logo.png";
+  static const String searchIcon = "assets/images/searchIcon.png";
+  static const String mostRecent = "assets/images/mostRecent.png";
+  static const String vector = "assets/images/vector.png";
+  static const String buttonBackground = "assets/images/bottomdecoration.png";
+  static const String leftDecoration = "assets/images/leftcorner.png";
+  static const String rightDecoration = "assets/images/rightcorner.png";
+  static const String hadeathBackground = "assets/images/Hadithbackground.png";
+  static const String sebhaheader = "assets/images/sebhaHeader.png";
+  static const String sebhabody = "assets/images/SebhaBody 1.png";
+  static const String soundWaves = "assets/images/soundWave 1.png";
+  static const String timecontainer = "assets/images/TimeImage.png";
+  static const String morningAzkar = "assets/images/morning.png";
+  static const String eveningAzkar = "assets/images/eveningimg.png";
+}
